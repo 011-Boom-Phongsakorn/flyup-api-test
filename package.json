@@ -1,0 +1,32 @@
+{
+  "name": "api-tests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:auth": "playwright test tests/auth",
+    "test:projects": "playwright test tests/projects",
+    "test:milestones": "playwright test tests/milestones",
+    "test:investments": "playwright test tests/investments",
+    "test:meetings": "playwright test tests/meetings",
+    "test:notifications": "playwright test tests/notifications",
+    "test:complaints": "playwright test tests/complaints",
+    "test:admin": "playwright test tests/admin",
+    "test:pioneer": "playwright test tests/pioneer",
+    "test:chat": "playwright test tests/chat",
+    "test:badges": "playwright test tests/badges",
+    "test:financial": "playwright test tests/financial",
+    "test:webhooks": "playwright test tests/webhooks",
+    "test:ui": "playwright test --ui"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "dotenv": "^17.4.2"
+  }
+}
